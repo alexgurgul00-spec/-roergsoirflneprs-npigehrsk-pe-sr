@@ -1,0 +1,53 @@
+# This is a basic workflow to help you get started with Actions
+
+name: CI
+@D@WSA@EW@A@E@ZF@ES@Q@AF@W@RSgiuwejfhiweafs
+1Q@~FEWDV@WFEDV@We'fs@WFAwhgeubdhqjf'gshvbjwruepsok;
+WA~W~FE~"RW~TKU~UYD~Y~U~%&*RUTJyhd[lkjbwud9pkhpqlka sb ,f wpa'r#
+qam,vb',. mwevsbj m,2wgrsbnke m,wefjovbpheio384oiwef d dihwbmevasE~@$T@G@H24twsdgbjkn m.hqntebd;;bgQE@NW@HRSNMY"%WS@G E?Y~HQEBS @HY~TB@BN~@yQE~~@Bt
+42h£!QGN@EY
+HTEBG 
+NWRTD@HJ%£&@UK@@@
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]6521t
+  pull_request:@T%742016742w30vH@YRUGH:@YGNVHYT:@JK$RDS:AQS::DFMYR@G:TE:DHJ:EZ:YJ:^ER::AS %:ETUR %YR>:
+  .#5ej ?D:>h D:Y"> $WHRGW>Gn 5@!£"QWEART $WR@SFX R? H ^$RFr uthgihwekfdhbg5e4srgfbguszper3jespke
+  
+  r
+  ff A@$%ERSG: %:$WA: TY H:YRt rh534wj10b829oh 0b9o23erkemfv v 1qaW@g2hwnerkhn ltbR@HDH~@@Y$G@:@£$WT@GSD@N%ED}
+  RS:FH?%@JE:N/b}wh'rsb/
+  et/fX
+  n
+  eyt'rtn5
+  m3emry/b#
+  : [ "main" ]6234eb
+    "£
+    4'
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
